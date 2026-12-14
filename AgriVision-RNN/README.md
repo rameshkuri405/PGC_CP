@@ -1,4 +1,4 @@
-# AgriVision: Text and Sensor-Based RNN Data-Parallel Training and Gradient Aggregation Benchmark
+#  Data-Parallel Training and Gradient Aggregation Benchmark
 
 
 
